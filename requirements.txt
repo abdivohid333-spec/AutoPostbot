@@ -1,1 +1,2 @@
-requirements.txt
+python-telegram-bot>=21.0
+aiohttp>=3.9.0
